@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/samama28/leetcode_problem/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/samama28/leetcode_problem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/samama28/leetcode_problem/tree/master/0383-ransom-note) |
@@ -24,4 +25,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/samama28/leetcode_problem/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
