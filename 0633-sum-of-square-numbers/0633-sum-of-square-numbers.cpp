@@ -1,20 +1,27 @@
 class Solution {
 public:
+bool perfect(int n){
+    int x=sqrt(n);
+    if(x*x==n) return true;
+    else return false;
+}
     bool judgeSquareSum(int c) {
-     long long low=0;
-     long long high=sqrt(c);
-     while(low<=high){
-        long long sum=(low*low)+(high*high);
-        if(sum==c){
-            return true;
+        int i=0; 
+        int j=c;
+        while(i<=j){
+            if(perfect(i) && perfect(j)){
+                return true;
+            }
+            else if(!perfect(j) ){
+                j=(int)sqrt(j)*(int)sqrt(j);
+                i=c-j;
+            }
+            else{
+                i=(int)(sqrt(i)+1)*(int)(sqrt(i)+1);
+                j=c-i;
+            }
         }
-        else if(sum<c){
-            low++;
-        }
-        else{
-            high--;
-        }
-     }
         return false;
+     
     }
 };
