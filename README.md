@@ -32,10 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/samama28/leetcode_problem/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/samama28/leetcode_problem/tree/master/0258-add-digits) |
+| [0633-sum-of-square-numbers](https://github.com/samama28/leetcode_problem/tree/master/0633-sum-of-square-numbers) |
 ## Two Pointers
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/samama28/leetcode_problem/tree/master/0202-happy-number) |
+| [0633-sum-of-square-numbers](https://github.com/samama28/leetcode_problem/tree/master/0633-sum-of-square-numbers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -48,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/samama28/leetcode_problem/tree/master/0258-add-digits) |
+## Binary Search
+|  |
+| ------- |
+| [0633-sum-of-square-numbers](https://github.com/samama28/leetcode_problem/tree/master/0633-sum-of-square-numbers) |
 <!---LeetCode Topics End-->
